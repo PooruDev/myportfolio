@@ -44,34 +44,32 @@
           tags: ["React", "Laravel", "MySQL", "Tailwind CSS", "Firebase"],
         },
         {
-          title: "PawCare",
-          role: "Frontend Developer & System Designer",
-          desc: "Veterinary appointment and pet healthcare booking web platform.",
+          title: "Pooru Scans",
+          role: "Full-Stack Developer & Product Designer",
+          desc: "Web-based manhwa reading platform that brings chapters from multiple sources into one organized catalog.",
           tags: [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "Node.js",
+            "Cloudflare Workers",
+            "Supabase",
+          ],
+        },
+        {
+          title: "CLIQUE",
+          role: "Full-Stack Developer & Product Designer",
+          desc: "Social and digital identity platform for sharing personalized profiles with a tap of an NFC card or a QR scan.",
+          tags: [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
             "Next.js",
-            "TypeScript",
-            "PostgreSQL",
-            "Prisma",
-            "Framer Motion",
+            "Tailwind CSS",
+            "Supabase",
+            "NFC",
+            "QR Code",
           ],
-        },
-        {
-          title: "Silent Petals",
-          role: "Game Developer & Narrative Designer",
-          desc: "Choice-based 2D anime romance and mystery adventure game.",
-          tags: [
-            "Unity",
-            "C#",
-            "Dialogue System",
-            "Pixel Art",
-            "Story Branching",
-          ],
-        },
-        {
-          title: "Kairova",
-          role: "Frontend Developer & Product Designer",
-          desc: "Modern manhwa reader platform with immersive digital reading experience.",
-          tags: ["Vue.js", "Node.js", "MongoDB", "Express", "Cloudinary"],
         },
       ];
 
@@ -628,9 +626,8 @@
         developer_bio:
           "A detail-oriented developer focused on building reliable, user-friendly web applications with an emphasis on quality assurance and clean, maintainable code. Passionate about improving system performance, debugging complex issues, and delivering smooth user experiences from front-end to back-end.",
         project_1_title: "Ignivox SOS",
-        project_2_title: "PawCare",
-        project_3_title: "Silent Petals",
-        project_4_title: "Kairova",
+        project_2_title: "Pooru Scans",
+        project_3_title: "CLIQUE",
       };
 
       function applyConfig(config) {
